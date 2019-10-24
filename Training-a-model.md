@@ -27,4 +27,5 @@ Once the project is created, a new tab is available: Prepare.
 
 This tab allow your to specify the data you'll use to train the model.
 
-## Data 
+## Data
+(Redacting)
