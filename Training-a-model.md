@@ -69,4 +69,39 @@ Once satisfied, click on done.
 
 # 3. Setting the features.
 The next panel allows you tune the audio features use on the samples.
-(Redacting)
+
+![Features panel](https://imgur.com/1MtEPib)
+
+In ```Sample Parameters``` you can specify the sample length (in second).
+
+```Preprocessing``` allows you to use pre-emphasis on the sample to amplify the high frequencies.
+
+```Window Parameters``` specifies the features extraction steps. Here, features are extracted on 64ms window every 32ms on 1s samples (Sample length) giving an input vector of size 30.
+
+```Features```. For now, only MFCC features are implemented. You can tune feature parameters and visualize what the mean net input will looks like by clicking on analyse samples.
+
+Once finished, click on ```Setup Features Parameters``` to go to the training step.
+
+# 4. Model setup and training.
+This tab allow you to tune the net and training parameters.
+
+![Training Tab](https://imgur.com/uJV6PSQ.png)
+
+In ```Model parameters``` you can change some of the net parameters such as Dropout, Loss function, Number of dense Layer and Layer's sizes or add a Gaussian noise layer.
+
+``` Training parameters ``` allows you to set the number of epoch, batch size and set some flags.
+
+Once satisfied click on ```Train``` to begin training. 
+
+The training might take some time as it need to extract all the features from the samples first. You can visualize in real time the progression of the training and stop it at any time.
+
+Once the training is complete or stopped the next tabs become available.
+
+If you are not satisfied you can click on ```Delete Model``` and start the training over with new parameters.
+
+# 5. Evaluate your model
+The Evaluate tab run the trained net on the training set and displays metrics.
+![Evaluate Tab](https://imgur.com/glocOqd.png)
+
+Wrongly classified samples are available to listen on the bottom panel. It allows you to spot bad apples in your sets. 
+
