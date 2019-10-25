@@ -28,4 +28,45 @@ Once the project is created, a new tab is available: Prepare.
 This tab allow your to specify the data you'll use to train the model.
 
 ## Data
+### Restriction
+For now, supported audio format are limited. It must be:
+* Uncompressed Wav files
+* Sample rate at 16000Hz
+* 1 channel
+* 2B encoding (Little endian)
+
+### Normalization
+To obtain proper results, the sample should be the same length centered around the word.
+You can use the ```data_script/trimming.py``` script to prepare your data. 
+
+***
+
+![Prepare interface](https://imgur.com/ify9Ady.png)
+
+There are two ways adding data:
+* Using a json file describing the data
+* Selecting a folder containing the samples
+
+## json file
+By selecting a json file (2) a prompt will ask you to select the field used to describe the samples:
+
+![Set fields](https://imgur.com/I4xeqUi.png)
+
+- ```File name``` is the field containing the ... file's name
+- ```Label``` is the field containing the keyword's name. Note that the name must be the same as the one set at the first step.
+- ```Attribute``` is the characteristic your want to use to split the samples between the different sets (training, validation, test). For instance the speaker.
+
+## Adding sample from folder
+To add sample from a folder (1), first select which keyword or non-keyword the folder contains using the comboBox at the far right, then click add from folder.
+The folder must contain only one kind of sample. 
+
+## Buildings sets
+By using the selector (3) set the percentages of sample you want to use to split the sets.
+
+You can choose to split the samples using the attributes (if there is any). In that case they will be split so that samples in the different sets have different attribute. For example, if the attributes are the speaker's id, speakers in the training set will be different than the ones in the other 2 sets.
+
+Once satisfied, click on done.
+
+# 3. Setting the features.
+The next panel allows you tune the audio features use on the samples.
 (Redacting)
