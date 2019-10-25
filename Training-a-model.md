@@ -70,7 +70,7 @@ Once satisfied, click on done.
 # 3. Setting the features.
 The next panel allows you tune the audio features use on the samples.
 
-![Features panel](https://imgur.com/1MtEPib)
+![Features panel](https://imgur.com/1MtEPib.png)
 
 In ```Sample Parameters``` you can specify the sample length (in second).
 
