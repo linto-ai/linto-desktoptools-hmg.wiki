@@ -105,3 +105,21 @@ The Evaluate tab run the trained net on the training set and displays metrics.
 
 Wrongly classified samples are available to listen on the bottom panel. It allows you to spot bad apples in your sets. 
 
+# 6. Test your model
+The test tab allow to run your model and try it using your microphone
+
+![Test tab](https://i.imgur.com/J78Ch5D.png)
+
+Click on test to start the real time inference. The chart display the result for each hotword. If the threshold is reached the sample is added to ```recorded activations``` output.
+
+# 7. Export your model
+
+Once you are satisfied you can export your model using the export tab. 
+
+![Export tab](https://i.imgur.com/bVlu5Jh.png)
+
+For now, only the tensorflow protobuf (.pb) is available. Select the model version and click on ```Tensorflow format```. Your model will be saved in *PROJECT_FOLDER*/output/*MODEL_NAME*/*VERSION*/.
+
+To export the parameters file click on ```Generate Manifest``` then select the destination. The *.param* file created contains the audio, feature and model parameters. 
+
+It can be passed directly as parameter to the [linto-command-module](). 
